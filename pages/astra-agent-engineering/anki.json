@@ -1,0 +1,104 @@
+{
+  "title": "GPT-6.3 Astra 智能体工程：组建自己的 AI 开发团队 · Anki 原句",
+  "source_type": "pdf",
+  "source_note": "摘自 beamnxw 的英文原文，按文中顺序排列。",
+  "source_url": "https://x.com/beamnxw/status/2132619201038680210",
+  "cards": [
+    {
+      "title": "先确认模型",
+      "front": "Before touching prompts or skills, verify you are running the new model.",
+      "back": "Before touching prompts or skills, verify you are running the new model. Old ChatGPT and Codex threads can stay pinned to gpt-6.2-astra.",
+      "time": "无时间戳",
+      "bold": [
+        "prompts or skills"
+      ],
+      "red": [
+        "new model"
+      ]
+    },
+    {
+      "title": "推理强度",
+      "front": "Save high, xhigh, max, and Persistent ∞ for scoped milestones backed by automated tests.",
+      "back": "Keep medium as your default. Save high, xhigh, max, and Persistent ∞ for scoped milestones backed by automated tests.",
+      "time": "无时间戳",
+      "bold": [
+        "Persistent ∞"
+      ],
+      "red": [
+        "automated tests"
+      ]
+    },
+    {
+      "title": "给出验收标准",
+      "front": "Focus on desired outcome, constraints, and acceptance criteria so Codex picks the implementation steps.",
+      "back": "1. Strip legacy instructions accumulated from older models while keeping architecture conventions and security boundaries. 2. Focus on desired outcome, constraints, and acceptance criteria so Codex picks the implementation steps. 3. Encourage Astra to challenge assumptions, investigate failures, and test alternatives within scope. 4. Start at medium effort and scale up only when complexity requires it.",
+      "time": "无时间戳",
+      "bold": [
+        "desired outcome"
+      ],
+      "red": [
+        "acceptance criteria"
+      ]
+    },
+    {
+      "title": "拆分里程碑",
+      "front": "Break work into testable milestones and write measurable checks into DONE.md.",
+      "back": "Read entry points, types, and existing tests before proposing edits. Break work into testable milestones and write measurable checks into DONE.md. Define file ownership boundaries for Builder and list edge cases.",
+      "time": "无时间戳",
+      "bold": [
+        "testable milestones"
+      ],
+      "red": [
+        "measurable checks"
+      ]
+    },
+    {
+      "title": "复用已有代码",
+      "front": "Ship minimal, clean diffs and reuse existing project helpers.",
+      "back": "Follow AGENTS.md commands and Architect boundaries strictly. Ship minimal, clean diffs and reuse existing project helpers. Run unit tests and typecheck per milestone; log updates to PROGRESS.md every 30m.",
+      "time": "无时间戳",
+      "bold": [
+        "minimal, clean diffs"
+      ],
+      "red": [
+        "reuse"
+      ]
+    },
+    {
+      "title": "修复后复查",
+      "front": "Fix visual bugs directly and capture fresh verification screenshots.",
+      "back": "Open target routes in Playwright MCP at 1440x900 (desktop) and 390x844 (mobile). Capture screenshots, inspect console errors, spacing, contrast, and overflow. Fix visual bugs directly and capture fresh verification screenshots.",
+      "time": "无时间戳",
+      "bold": [
+        "visual bugs"
+      ],
+      "red": [
+        "fresh verification screenshots"
+      ]
+    },
+    {
+      "title": "并行比较方案",
+      "front": "When torn between two designs or architectures, copy @p_rabtsevich's workflow from his 617-subagent week: send Option A and Option B to separate subagents and review both live outputs side by side.",
+      "back": "Codex can spawn isolated child agents in parallel and report back to your main thread. Run /subagents in Codex CLI to inspect or switch threads. When torn between two designs or architectures, copy @p_rabtsevich's workflow from his 617-subagent week: send Option A and Option B to separate subagents and review both live outputs side by side.",
+      "time": "无时间戳",
+      "bold": [
+        "separate subagents"
+      ],
+      "red": [
+        "side by side"
+      ]
+    },
+    {
+      "title": "中途纠偏",
+      "front": "Check PROGRESS.md from your laptop or phone and send a short correction tied to the active milestone.",
+      "back": "3. Set a bounded budget: Start with 4 to 8 hours, matching @dkundel's 6-hour build or @clairevo's 12-hour 250k-line cleanup. 4. Steer mid-flight without resetting: Check PROGRESS.md from your laptop or phone and send a short correction tied to the active milestone.",
+      "time": "无时间戳",
+      "bold": [
+        "PROGRESS.md"
+      ],
+      "red": [
+        "active milestone"
+      ]
+    }
+  ]
+}
