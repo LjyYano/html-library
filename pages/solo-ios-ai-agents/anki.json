@@ -1,0 +1,88 @@
+{
+  "title": "一个人如何用 AI 智能体经营 iOS 应用公司 · Anki 原句",
+  "source_type": "pdf",
+  "source_note": "Greg Isenberg 的英文原文，按出现顺序摘录。",
+  "source_url": "https://x.com/gregisenberg/status/2134031580272238781",
+  "cards": [
+    {
+      "title": "人工审批",
+      "front": "Your job is to approve anything that spends money, gets published, or gets submitted to Apple.",
+      "back": "On which model gets which job, I wouldn’t overthink it. For the builder I’d use Claude Code or Codex, because both connect straight to Xcode. For the tester, I’d use a different model from the one that built the app, since models go easy on their own work. For the jobs that are mostly writing, like hooks and store copy, try 2 and keep the one whose writing you like. Some teams pick a different model for every job and use Gemini for the writing heavy ones. Your job is to approve anything that spends money, gets published, or gets submitted to Apple.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "approve"
+      ]
+    },
+    {
+      "title": "先确定用户",
+      "front": "Whichever route you take, think about who the app is for before you think about what it does.",
+      "back": "Whichever route you take, think about who the app is for before you think about what it does. A lot of app builders make things for people like themselves, so some big audiences get almost nothing made for them. The app from the intro, heyyyy, is a good example. It’s a chat story app, and its main customer is a mom in her early thirties who has 30 minutes to herself after the kids are in bed.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "who the app is for"
+      ]
+    },
+    {
+      "title": "放弃条件",
+      "front": "Before you move on, have a reason to stop.",
+      "back": "Before you move on, have a reason to stop. If the reviews are mostly happy, or the only complaint is price, I’d go back to the list from part 1 and pick the next one. Dropping an idea costs you an afternoon at this point, and later it costs you a month.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "reason to stop"
+      ]
+    },
+    {
+      "title": "设计参照",
+      "front": "Agents are much better at matching a reference than at following the word “clean.”",
+      "back": "Make a folder called taste and drop in 4 or 5 screenshots of apps you love using, with 1 line each on why. Agents are much better at matching a reference than at following the word “clean.”",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "matching a reference"
+      ]
+    },
+    {
+      "title": "回归测试",
+      "front": "Write 1 test for each complaint.",
+      "back": "Write 1 test for each complaint. If people said the old app loses their data, the test adds something, closes the app, opens it again and checks it’s still there. If they said canceling was impossible, the test finds the cancel button in under 3 taps.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "each complaint"
+      ]
+    },
+    {
+      "title": "付费时机",
+      "front": "Show the paywall right after the first win, and never on launch.",
+      "back": "Show the paywall right after the first win, and never on launch. The first win is the moment the app does the thing they came for. They scanned the document, they got the summary, they finished the first workout. Get them there in under a minute, and then ask.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "first win"
+      ]
+    },
+    {
+      "title": "播放与试用",
+      "front": "If the views are there and the trials aren’t, you found something entertaining that doesn’t sell your app, and you keep looking.",
+      "back": "Here’s how I’d know I had fit. The same format works 3 times in a row. People in the comments ask what the app is. And trial starts move on the days those videos go out. If the views are there and the trials aren’t, you found something entertaining that doesn’t sell your app, and you keep looking.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "trials aren’t"
+      ]
+    },
+    {
+      "title": "试错成本",
+      "front": "You can be wrong five times in a year and still be around for the sixth.",
+      "back": "What changed is how cheap it is to try. Not long ago, finding out an idea was bad cost you months and a developer. Now it costs a couple of weekends and a subscription you already pay for. You can be wrong five times in a year and still be around for the sixth.",
+      "time": "无时间戳",
+      "bold": [],
+      "red": [
+        "the sixth"
+      ]
+    }
+  ]
+}
