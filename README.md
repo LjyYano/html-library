@@ -90,3 +90,9 @@ python3 -m http.server 8000 --directory dist
 - Settings → Pages → Custom domain 设置 `read.yano.blog`，验证后启用 HTTPS。
 
 **注意：** 当前仓库公开可见，不要提交个人隐私或未经授权的敏感内容；第三方视频完整转录公开转载可能存在版权问题。
+
+## 7. 目录层级与全站访问
+
+新文章的桌面和移动目录使用 .toc、.mobile-toc 或 data-reader-toc 容器。每项单独使用 button 或 a，编号放在文字开头。一级写作「6. 增长」，二级写作「6.1 内容形式」，三级写作「6.1.1 示例」。构建脚本统一按层级增加 24px 缩进，换行后保持对齐。离线单文件也请从本地构建结果生成。
+
+GitHub Actions 构建时统一加密 dist，发布环境需提供 Node.js 22 或以上。运行 READER_SEAL=1 python3 scripts/build.py 可本地测试发布模式。默认本地构建保留可离线阅读的明文，请勿手动发布。访问需要 HTTPS、Service Worker 和 IndexedDB，首次解锁后 24 小时到期，刷新不延长。只提交公钥和加密的私钥，禁止在仓库中记录访问密码。网站访问限制不改变公开源码和 Git 历史的可见性。

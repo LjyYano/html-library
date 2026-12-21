@@ -1,0 +1,28 @@
+// Only the public key is used in CI. Each resource gets a fresh AES key and IV.
+const fs = require('node:fs'), path = require('node:path'), c = require('node:crypto')
+const {publicKey} = require('./keys.json')
+const root = path.resolve(__dirname, '../../dist')
+const read = name => fs.readFileSync(path.join(__dirname,name),'utf8')
+const login = read('login.html').replace('/*GATE*/',read('session.js')+'\n'+read('login.js'))
+  .replace('/*KEYS*/',()=>read('keys.json'))
+const files = JSON.parse(fs.readFileSync(0,'utf8'))
+const routes = Object.create(null)
+const directory = path.join(root,'sealed')
+fs.mkdirSync(directory)
+for (const [file,mime] of Object.entries(files)) {
+  const source = path.join(root,file)
+  const data = fs.readFileSync(source)
+  if (file.endsWith('.html') && !data.includes('reader-expiry')) throw Error('Missing expiry check: '+file)
+  const key=c.randomBytes(32), iv=c.randomBytes(12)
+  const cipher=c.createCipheriv('aes-256-gcm',key,iv)
+  cipher.setAAD(Buffer.from(file))
+  const wrapped=c.publicEncrypt({key:publicKey,oaepHash:'sha256',padding:c.constants.RSA_PKCS1_OAEP_PADDING},key)
+  const payload=Buffer.concat([wrapped,iv,cipher.update(data),cipher.final(),cipher.getAuthTag()])
+  const id=c.createHash('sha256').update(file).digest('hex')
+  fs.writeFileSync(path.join(directory,id+'.bin'),payload)
+  routes['/'+file]=[id,mime]
+  if(file.endsWith('.html')) fs.writeFileSync(source,login)
+  else fs.unlinkSync(source)
+}
+fs.writeFileSync(path.join(root,'404.html'),login)
+fs.writeFileSync(path.join(root,'reader-sw.js'),read('session.js')+'\nconst routes='+JSON.stringify(routes)+';\n'+read('worker.js'))

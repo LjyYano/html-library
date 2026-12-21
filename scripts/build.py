@@ -13,6 +13,8 @@ import datetime as dt
 import html
 from html.parser import HTMLParser
 import json
+import os
+from reader import finish
 import re
 import shutil
 from pathlib import Path
@@ -502,6 +504,7 @@ def main() -> None:
         shutil.copy2(cname, DIST / "CNAME")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     (DIST / "articles.json").write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
+    finish(DIST, os.environ.get("GITHUB_ACTIONS") == "true" or os.environ.get("READER_SEAL") == "1")
     print(f"Generated {len(articles)} article(s) in {DIST}")
     for article in articles:
         print(f" - {article['title']} -> /{article['url']}")
