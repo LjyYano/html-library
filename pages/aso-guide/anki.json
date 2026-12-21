@@ -1,0 +1,104 @@
+{
+  "title": "ASO 完全指南：App Store 优化 · Anki 原句",
+  "source_type": "pdf",
+  "source_note": "摘自 Darius Pop 的英文原文，按文中顺序排列。",
+  "source_url": "https://x.com/tyd3n_/status/2117694233301725635",
+  "cards": [
+    {
+      "title": "标题的写法",
+      "front": "Keep the title natural, relevant, and within Apple's 30-character limit.",
+      "back": "This isn't some magical trick that guarantees better rankings just because the keyword comes first. But it immediately tells people what your app does, and that's important when someone is scrolling through search results. Keep the title natural, relevant, and within Apple's 30-character limit. Hopefully, one day we'll have the luxury of people searching directly for our beautiful app names.",
+      "time": "无时间戳",
+      "bold": [
+        "natural, relevant"
+      ],
+      "red": [
+        "30-character limit"
+      ]
+    },
+    {
+      "title": "关键词去重",
+      "front": "Don't waste characters repeating words you've already used.",
+      "back": "Of course, that doesn't mean every possible combination will rank. You still need to choose relevant keywords, and some exact phrases may be worth keeping together. But in general: Don't waste characters repeating words you've already used.",
+      "time": "无时间戳",
+      "bold": [
+        "repeating words"
+      ],
+      "red": [
+        "already used"
+      ]
+    },
+    {
+      "title": "截图的说服力",
+      "front": "Show benefits, not just features. Explain what the user gets from using your app.",
+      "back": "Avoid tiny text. Remember that people are looking at these screenshots on their phones. Use good contrast. Don't put light gray text on a white background and expect people to read it. Show benefits, not just features. Explain what the user gets from using your app.",
+      "time": "无时间戳",
+      "bold": [
+        "Show benefits"
+      ],
+      "red": [
+        "not just features"
+      ]
+    },
+    {
+      "title": "邀请评价的时机",
+      "front": "Wait until they've actually experienced something useful.",
+      "back": "But please, don't ask them immediately after opening it for the first time. That's annoying. Wait until they've actually experienced something useful. Maybe they've completed a task, reached a milestone, or achieved something with your app. That's a much better moment to ask.",
+      "time": "无时间戳",
+      "bold": [
+        "Wait until"
+      ],
+      "red": [
+        "something useful"
+      ]
+    },
+    {
+      "title": "搜索习惯",
+      "front": "Translate for how people search, not just how words are written.",
+      "back": "Also, keep in mind that App Store localizations depend on supported languages and storefronts, not simply one independent keyword field for every country. So check which languages Apple supports in your target markets. The main point is simple: Translate for how people search, not just how words are written.",
+      "time": "无时间戳",
+      "bold": [
+        "Translate"
+      ],
+      "red": [
+        "how people search"
+      ]
+    },
+    {
+      "title": "定价调研",
+      "front": "Research purchasing power, local competitors, subscription behavior, and your actual costs.",
+      "back": "These are just starting points, not universal rules. You shouldn't randomly throw countries into tiers either. Research purchasing power, local competitors, subscription behavior, and your actual costs. For example, if your base subscription is €10/month, you might test a lower price in a market where €10 is relatively expensive.",
+      "time": "无时间戳",
+      "bold": [
+        "purchasing power"
+      ],
+      "red": [
+        "actual costs"
+      ]
+    },
+    {
+      "title": "新应用选词",
+      "front": "Find relevant keywords with decent demand and competition that my app has a realistic chance of handling.",
+      "back": "My general strategy is pretty simple: Find relevant keywords with decent demand and competition that my app has a realistic chance of handling. I don't always go for the biggest ones. Especially when the app is still small. You can always target more competitive keywords as your app grows.",
+      "time": "无时间戳",
+      "bold": [
+        "relevant keywords"
+      ],
+      "red": [
+        "realistic chance"
+      ]
+    },
+    {
+      "title": "排名与归因",
+      "front": "It doesn't necessarily mean every improvement came from your metadata changes, but at least you can start understanding how your visibility is changing.",
+      "back": "For example, let's say your app is ranking #47 for a keyword. After making some changes, you move to #28. Then #16. That's useful information. It doesn't necessarily mean every improvement came from your metadata changes, but at least you can start understanding how your visibility is changing.",
+      "time": "无时间戳",
+      "bold": [
+        "metadata changes"
+      ],
+      "red": [
+        "visibility is changing"
+      ]
+    }
+  ]
+}
