@@ -1,0 +1,104 @@
+{
+  "title": "AI 时代的职业建议 · Anki 原句",
+  "source_type": "pdf",
+  "source_url": "https://x.com/philhchen/status/2072793818945167475",
+  "source_note": "按 Phil Chen 的英文原文顺序摘录。",
+  "cards": [
+    {
+      "title": "时间与关系",
+      "front": "Access to real time and strong relationships with other humans is still rare.",
+      "back": "Access to capital is far easier now than ever before. Access to real time and strong relationships with other humans is still rare. Proven excellence in past, related endeavors remains of the highest signal, so my concrete advice is to spend time doing good work and ensuring it's known to other reputable people who themselves do good work.",
+      "time": "无时间戳",
+      "bold": [
+        "real time"
+      ],
+      "red": [
+        "strong relationships"
+      ]
+    },
+    {
+      "title": "选择与分配",
+      "front": "The most important skills will be the ones related to problem selection and resource allocation.",
+      "back": "The most important skills will be the ones related to problem selection and resource allocation. Ever-powerful agents are able to take on complex, well-defined problems, so the most impactful people will be the ones best at identifying important problems and then allocating tokens and time to solving them.",
+      "time": "无时间戳",
+      "bold": [
+        "problem selection"
+      ],
+      "red": [
+        "resource allocation"
+      ]
+    },
+    {
+      "title": "离前沿有多近",
+      "front": "To choose a role, think about whether the role will allow you to work directly on the frontier of whatever problem the company is solving.",
+      "back": "To choose a company, the advice here is simple: evaluate whether the company is working on the most ambitious form of their problem, and then whether they actually have a shot at solving it. To choose a role, think about whether the role will allow you to work directly on the frontier of whatever problem the company is solving.",
+      "time": "无时间戳",
+      "bold": [
+        "work directly"
+      ],
+      "red": [
+        "frontier"
+      ]
+    },
+    {
+      "title": "反复打磨",
+      "front": "Nothing is perfect on the first try, so the last mile is often about iteration.",
+      "back": "Learning to execute well in the last mile requires both practice and focus. Nothing is perfect on the first try, so the last mile is often about iteration. Because progress with coding agents has been so rapid, it is often better to take learnings from prior iterations and just start from scratch with the next generation of intelligence. Practice this with your own projects. Take the initiative to spend just a little more time on polish, clean architecture, scalability, or creativity. I’ve definitely seen the impact across candidates for those who have done this.",
+      "time": "无时间戳",
+      "bold": [
+        "last mile"
+      ],
+      "red": [
+        "iteration"
+      ]
+    },
+    {
+      "title": "站到能看见机会的位置",
+      "front": "Not every opportunity will materialize into a goal, but being in the right position to see the opportunities is the first step to scoring goals.",
+      "back": "Not every opportunity will materialize into a goal, but being in the right position to see the opportunities is the first step to scoring goals. This again comes down to reputation and expertise. The Cursor opportunity came because I had a good reputation among my mutuals with Michael and Aman, and the Anthropic opportunity came because I had been investing both professional and personal time into problems that were interesting to the team there.",
+      "time": "无时间戳",
+      "bold": [
+        "right position"
+      ],
+      "red": [
+        "first step"
+      ]
+    },
+    {
+      "title": "团队和市场",
+      "front": "At its core, selecting early-stage companies is primarily about the team and the market.",
+      "back": "At its core, selecting early-stage companies is primarily about the team and the market. Many candidates today anchor onto the existing product, but that almost always evolves into something very different if the team is good. Anthropic’s initial demo was a Slackbot that was worse than ChatGPT for me.",
+      "time": "无时间戳",
+      "bold": [
+        "team"
+      ],
+      "red": [
+        "market"
+      ]
+    },
+    {
+      "title": "从失败中学习",
+      "front": "Most ideas will eventually fail at scale and understanding these failures is the first step to building an understanding of what actually works.",
+      "back": "Many compute providers like Modal provide credits for academics. Use them and explore your ideas now. Most ideas will eventually fail at scale and understanding these failures is the first step to building an understanding of what actually works.",
+      "time": "无时间戳",
+      "bold": [
+        "fail at scale"
+      ],
+      "red": [
+        "understanding these failures"
+      ]
+    },
+    {
+      "title": "研究的起点",
+      "front": "Ultimately, I believe that being a researcher is a mentality, not an occupation.",
+      "back": "Ultimately, I believe that being a researcher is a mentality, not an occupation. Most work of a researcher in frontier labs is a mix of being curious enough to explore new ideas, fighting against infrastructure to implement the ideas, understanding the full system in extreme detail to debug issues efficiently, and articulating the value of the results to secure more compute. You can do all of this without being in a frontier lab.",
+      "time": "无时间戳",
+      "bold": [
+        "researcher"
+      ],
+      "red": [
+        "mentality"
+      ]
+    }
+  ]
+}
